@@ -1,0 +1,6 @@
+[submodule "gold-fish"]
+	path = gold-fish
+	url = git@github.com:jasonwu513/goldfish-diary.git
+[submodule "obsidian"]
+	path = obsidian
+	url = git@github.com:jasonwu513/obsidian.git
